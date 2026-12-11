@@ -99,6 +99,16 @@
       repoUrl: 'https://github.com/KrishnaGupta-coder/DevVault-AI'
     },
     {
+      day: 'DAY 10',
+      title: 'CareerRadar AI',
+      emoji: '🤝',
+      category: 'career',
+      desc: 'Ban-free daily radar & AI pitch studio for Founder’s Office, Sales, Partnerships, Community & Customer Success roles.',
+      tags: ['Business Roles', 'Gmail Drafts', 'Zero-Ban'],
+      liveUrl: 'https://krishnagupta-coder.github.io/CareerRadar-AI/',
+      repoUrl: 'https://github.com/KrishnaGupta-coder/CareerRadar-AI'
+    },
+    {
       day: 'AUTOMATION',
       title: 'AutoPilot Kit (Windows)',
       emoji: '🤖',
